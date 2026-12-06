@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Terima kasih telah mencoba simulasi pemesanan StepElle.">
+  <meta name="theme-color" content="#79513a">
+  <title>Terima Kasih | StepElle</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-240SXW6PNB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-240SXW6PNB', { allow_google_signals: false, allow_ad_personalization_signals: false });
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="terima">
+  <div class="page-curtain" aria-hidden="true"><span class="curtain-logo">StepElle<i>✦</i></span></div>
+  <header class="site-header">
+    <a class="logo" href="index.html">StepElle<span>✦</span></a>
+    <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="nav" id="siteNav" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang Kami</a><a href="bantuan.html">Bantuan</a></nav>
+    <a class="bag" href="keranjang.html" aria-label="Buka keranjang">🛍 <small id="cartCount">0</small></a>
+  </header>
+  <main>
+    <section class="thanks">
+      <canvas id="confetti" aria-hidden="true"></canvas>
+      <svg class="check-svg" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M24 41 l11 11 l22 -24"/></svg>
+      <p class="eyebrow">PESANAN SIMULASI SELESAI</p>
+      <h1>Terima <em>kasih!</em></h1>
+      <p class="thanks-msg" id="thanksMsg">Terima kasih sudah mencoba simulasi pemesanan di StepElle.</p>
+      <div class="order-box" id="orderBox" hidden></div>
+      <p class="demo-note">Ini adalah simulasi untuk proyek kuliah Web Development Lab. Belum ada pembayaran atau pengiriman sungguhan, dan kami tidak menyimpan data pribadi.</p>
+      <div class="thanks-actions"><a class="button" href="index.html">Kembali ke Beranda <span>→</span></a><a class="button button-outline" href="produk.html">Lihat Koleksi Lagi</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="logo footer-logo" href="index.html">StepElle<span>✦</span></a>
+    <p>Langkah nyaman, gaya elegan, dan percaya diri di setiap kesempatan.</p>
+    <nav class="footer-nav" aria-label="Navigasi footer"><a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang Kami</a><a href="bantuan.html">Bantuan</a><a href="keranjang.html">Keranjang</a></nav>
+    <p class="privacy-note">Website ini tidak meminta atau menyimpan data pribadi pengunjung. Statistik kunjungan anonim memakai Google Analytics 4.</p>
+    <a class="survey-link" href="https://forms.gle/8BkJcHBbwJgB26Au5" target="_blank" rel="noopener noreferrer">Isi kuesioner pengunjung</a>
+    <small class="proto-note">Prototipe proyek kuliah Web Development Lab. Bisnis bersifat fiktif.</small>
+  </footer>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
